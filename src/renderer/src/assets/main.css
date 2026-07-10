@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Component utility classes */
+@layer components {
+  .input {
+    @apply block w-full px-3 py-2 text-sm border border-gray-300 rounded-lg bg-white text-gray-900 placeholder-gray-400
+           focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors;
+  }
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700
+           disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 border border-gray-300 text-gray-700 text-sm font-medium rounded-lg hover:bg-gray-50
+           disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .toolbar-btn {
+    @apply px-3 py-1.5 text-sm text-gray-700 rounded-md hover:bg-gray-100 transition-colors font-medium;
+  }
+  .toolbar-btn-primary {
+    @apply px-3 py-1.5 text-sm bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors font-medium
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .toolbar-icon-btn {
+    @apply w-8 h-8 flex items-center justify-center text-gray-500 rounded-md hover:bg-gray-100 transition-colors
+           disabled:opacity-40 disabled:cursor-not-allowed text-base;
+  }
+  .filter-label {
+    @apply block text-xs font-semibold text-gray-500 mb-1.5 uppercase tracking-wide;
+  }
+}
+
+/* Custom CSS variables for theming */
+:root {
+  --color-node-bg: #ffffff;
+  --color-node-border: #e2e8f0;
+  --color-node-text: #1e293b;
+  --color-canvas-bg: #f8fafc;
+  --color-sidebar-bg: #f1f5f9;
+  --color-accent: #3b82f6;
+}
+
+.dark {
+  --color-node-bg: #1e293b;
+  --color-node-border: #334155;
+  --color-node-text: #f1f5f9;
+  --color-canvas-bg: #0f172a;
+  --color-sidebar-bg: #1e293b;
+  --color-accent: #60a5fa;
+}
+
+/* React Flow overrides */
+.react-flow__background {
+  background-color: var(--color-canvas-bg);
+}
+
+.react-flow__minimap {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Smooth node transitions */
+.react-flow__node {
+  transition: opacity 0.2s ease;
+}
+
+.react-flow__node.dimmed {
+  opacity: 0.2;
+}

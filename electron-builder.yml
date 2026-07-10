@@ -1,0 +1,29 @@
+appId: com.family-tree.app
+productName: Family Tree
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - out/**/*
+fileAssociations:
+  - ext: ftree
+    name: Family Tree File
+    description: Family Tree document
+    role: Editor
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: Family Tree
+mac:
+  target: dmg
+  icon: resources/icon.icns
+  category: public.app-category.lifestyle
+linux:
+  target: AppImage
+  icon: resources/icon.png

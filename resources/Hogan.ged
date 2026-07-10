@@ -1,0 +1,502 @@
+0 HEAD
+1 SOUR FamilyTreeApp
+2 VERS 1.0
+2 NAME Family Tree Desktop
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 DATE 03 JUN 2026
+1 FILE Hogan.ged
+0 @I1@ INDI
+1 NAME Raymond Everret /Hogan/
+2 GIVN Raymond Everret
+2 _MIDN Everret
+2 SURN Hogan
+1 SEX M
+1 BIRT
+2 DATE 12 SEP 1972
+2 PLAC Long Island, New York
+1 OCCU Systems Engineer Boeing
+1 NATI American
+1 RELI Christian
+1 FAMS @F3@
+1 FAMC @F6@
+0 @I2@ INDI
+1 NAME Emma Marie /Mass/
+2 GIVN Emma Marie
+2 _MIDN Marie
+2 SURN Mass
+2 _MARN Bailey
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1996
+1 FAMS @F1@
+1 FAMC @F3@
+2 PEDI step
+0 @I3@ INDI
+1 NAME Lucas /Mass/
+2 GIVN Lucas
+2 SURN Mass
+1 SEX M
+1 BIRT
+2 DATE 02 JAN 2000
+1 FAMS @F1@
+0 @I4@ INDI
+1 NAME Sedona /Mass/
+2 GIVN Sedona
+2 SURN Mass
+1 SEX F
+1 BIRT
+2 DATE 08 SEP 2024
+1 FAMC @F1@
+0 @I5@ INDI
+1 NAME Shilo /Mass/
+2 GIVN Shilo
+2 SURN Mass
+1 SEX U
+1 BIRT
+2 DATE 01 JAN 2026
+1 FAMC @F1@
+0 @I6@ INDI
+1 NAME Benjamin Edward /Hogan/
+2 GIVN Benjamin Edward
+2 _MIDN Edward
+2 SURN Hogan
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 2001
+1 FAMS @F2@
+1 FAMC @F3@
+0 @I7@ INDI
+1 NAME Sophia Mary /Hogan/
+2 GIVN Sophia Mary
+2 _MIDN Mary
+2 SURN Hogan
+2 _MARN Fanchin
+1 SEX F
+1 BIRT
+2 DATE 19 AUG 2003
+1 FAMS @F2@
+0 @I8@ INDI
+1 NAME Jacob Mitchell /Hogan/
+2 GIVN Jacob Mitchell
+2 _MIDN Mitchell
+2 SURN Hogan
+1 SEX M
+1 BIRT
+2 DATE 04  2003
+1 FAMC @F3@
+0 @I9@ INDI
+1 NAME Zoe Abagail /Ebio/
+2 GIVN Zoe Abagail
+2 _MIDN Abagail
+2 SURN Ebio
+2 _MARN Hogan
+1 SEX F
+1 BIRT
+2 DATE 20 APR 2005
+1 FAMS @F4@
+1 FAMC @F3@
+0 @I10@ INDI
+1 NAME Renee Marie /Hogan/
+2 GIVN Renee Marie
+2 _MIDN Marie
+2 SURN Hogan
+2 _MARN Fairman
+1 SEX F
+1 BIRT
+2 DATE 12 MAR 1972
+1 OCCU Life-Sites
+1 NATI American
+1 RELI Christian
+1 FAMS @F3@
+1 FAMC @F5@
+0 @I11@ INDI
+1 NAME Noah /Ebio/
+2 GIVN Noah
+2 SURN Ebio
+1 SEX M
+1 FAMS @F4@
+0 @I12@ INDI
+1 NAME Jedidiah /Ebio/
+2 GIVN Jedidiah
+2 SURN Ebio
+1 SEX M
+1 BIRT
+2 DATE 01 SEP 2026
+1 FAMC @F4@
+0 @I13@ INDI
+1 NAME Mitchell Leroy /Fairman/
+2 GIVN Mitchell Leroy
+2 _MIDN Leroy
+2 SURN Fairman
+1 SEX M
+1 BIRT
+2 DATE 02 MAR 1940
+1 DEAT Y
+2 DATE 1976
+1 NATI American
+1 FAMS @F5@
+1 FAMC @F14@
+0 @I14@ INDI
+1 NAME Janice Marie /Fairman/
+2 GIVN Janice Marie
+2 _MIDN Marie
+2 SURN Fairman
+2 _MARN Harrison
+1 SEX F
+1 BIRT
+2 DATE 16 NOV 1940
+1 DEAT Y
+2 DATE 2022
+1 OCCU Nurse
+1 NATI American
+1 RELI Christian
+1 FAMS @F5@
+1 FAMC @F12@
+0 @I15@ INDI
+1 NAME Robert Edward /Hogan/
+2 GIVN Robert Edward
+2 _MIDN Edward
+2 SURN Hogan
+2 NICK Bob
+1 SEX M
+1 BIRT
+2 DATE 01 JAN 1946
+2 PLAC Queens, New York
+1 DEAT Y
+2 DATE OCT 2017
+2 PLAC Palm Beach Florida
+1 OCCU Army, Trainer Nuclear Power
+1 NATI American
+1 NOTE Bob was in the Vietnam War where he worked as a deasil mechanic. 
+Story -> While in Vietnam he was driving and had his drink sniped out of his hand. He wasn't scared, but instead pissed someone destroyed his drink. 
+1 FAMS @F6@
+1 FAMC @F7@
+0 @I16@ INDI
+1 NAME Merliu /Hogan/
+2 GIVN Merliu
+2 SURN Hogan
+2 _MARN Wright
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1951
+1 OCCU Tailor, Bartender
+1 NATI American
+1 RELI Christian
+1 FAMS @F6@
+1 FAMC @F8@
+0 @I17@ INDI
+1 NAME Doris Ranella /Hogan/
+2 GIVN Doris Ranella
+2 _MIDN Ranella
+2 SURN Hogan
+2 _MARN Westerlund
+1 SEX F
+1 BIRT
+2 PLAC Gutenburg, Sweden 
+1 DEAT Y
+2 DATE 2006
+2 PLAC Palm Beach Florida
+1 NATI Swedish
+1 NOTE Immigrated from Gothenburg Sweden at the age of 3.
+1 FAMS @F7@
+0 @I18@ INDI
+1 NAME Edward Francis /Hogan/
+2 GIVN Edward Francis
+2 _MIDN Francis
+2 SURN Hogan
+1 SEX M
+1 BIRT
+2 PLAC Brooklyn, New York
+1 DEAT Y
+1 FAMS @F7@
+0 @I19@ INDI
+1 NAME Everett Daniel /Wright/
+2 GIVN Everett Daniel
+2 _MIDN Daniel
+2 SURN Wright
+1 SEX M
+1 BIRT
+2 DATE MAR 1921
+2 PLAC Munci, Indiana 
+1 DEAT Y
+2 DATE 1983
+1 OCCU Aerospace Draftsman, Artists
+1 NATI American
+1 FAMS @F8@
+0 @I20@ INDI
+1 NAME Norma Jean /Wright/
+2 GIVN Norma Jean
+2 _MIDN Jean
+2 SURN Wright
+2 _MARN Betts
+1 SEX F
+1 BIRT
+2 DATE 27 JUN 1919
+2 PLAC Dayton, Ohio
+1 DEAT Y
+2 DATE 1978
+1 OCCU Hairdresser
+1 NATI American
+1 FAMS @F8@
+1 FAMC @F9@
+0 @I21@ INDI
+1 NAME Hasel Mae /Betts/
+2 GIVN Hasel Mae
+2 _MIDN Mae
+2 SURN Betts
+2 _MARN Brown
+1 SEX F
+1 BIRT
+2 DATE 07 APR 1899
+2 PLAC Circleville, Ohio
+1 DEAT Y
+2 DATE 1960
+1 OCCU Homemaker
+1 NOTE Nana
+1 FAMS @F9@
+0 @I22@ INDI
+1 NAME Charles Allen /Betts/
+2 GIVN Charles Allen
+2 _MIDN Allen
+2 SURN Betts
+1 SEX M
+1 BIRT
+2 PLAC Circleville Ohio
+1 DEAT Y
+2 DATE 1960
+1 OCCU Milkman, Rent-a-Cop
+1 NATI American
+1 NOTE Worked as a horse and buggy milkman
+1 FAMS @F9@
+0 @I23@ INDI
+1 NAME Darleen /Armstrong/
+2 GIVN Darleen
+2 SURN Armstrong
+2 _MARN Hogan
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1975
+1 NATI American
+1 FAMS @F10@
+1 FAMC @F6@
+0 @I24@ INDI
+1 NAME Susan /Fairman/
+2 GIVN Susan
+2 SURN Fairman
+1 SEX F
+1 FAMC @F5@
+0 @I25@ INDI
+1 NAME Charles /Wright/
+2 GIVN Charles
+2 SURN Wright
+1 SEX M
+1 DEAT Y
+2 DATE 2012
+1 FAMC @F8@
+0 @I26@ INDI
+1 NAME Partrica /Ward/
+2 GIVN Partrica
+2 SURN Ward
+2 _MARN Hogan
+1 SEX F
+1 BIRT
+2 DATE 1945
+1 NATI American
+1 FAMC @F7@
+0 @I27@ INDI
+1 NAME Gary /Fairman/
+2 GIVN Gary
+2 SURN Fairman
+1 SEX M
+1 OCCU CEO SIM, Missionary, US Navy Retired
+1 NATI American
+1 RELI Christian
+1 FAMC @F5@
+0 @I28@ INDI
+1 NAME Randal /Fairman/
+2 GIVN Randal
+2 SURN Fairman
+1 SEX M
+1 FAMS @F11@
+1 FAMC @F5@
+0 @I29@ INDI
+1 NAME John /Armstrong/
+2 GIVN John
+2 SURN Armstrong
+1 SEX M
+1 BIRT
+2 DATE 01 MAR 1965
+2 PLAC Illinois
+1 NATI American
+1 FAMS @F10@
+0 @I30@ INDI
+1 NAME Mark /Armstrong/
+2 GIVN Mark
+2 SURN Armstrong
+1 SEX M
+1 BIRT
+2 DATE 30 DEC 2003
+2 PLAC Fairfax, Virginia
+1 NATI American
+1 FAMC @F10@
+0 @I31@ INDI
+1 NAME Jason /Armstrong/
+2 GIVN Jason
+2 SURN Armstrong
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 2007
+2 PLAC Fairfax, Virginia
+1 FAMC @F10@
+0 @I32@ INDI
+1 NAME Hedi /Armstrong/
+2 GIVN Hedi
+2 SURN Armstrong
+1 SEX F
+1 BIRT
+2 DATE 13 OCT 2012
+2 PLAC Fairfax, Virginia
+1 FAMC @F10@
+0 @I33@ INDI
+1 NAME Robin /Fairman/
+2 GIVN Robin
+2 SURN Fairman
+1 SEX F
+1 OCCU Missionary
+1 NATI American
+1 RELI Christian
+1 FAMS @F11@
+0 @I34@ INDI
+1 NAME Lilly /Fairman/
+2 GIVN Lilly
+2 SURN Fairman
+1 SEX F
+1 FAMC @F11@
+0 @I35@ INDI
+1 NAME Ally /Fairman/
+2 GIVN Ally
+2 SURN Fairman
+1 SEX F
+1 NATI American
+1 RELI Christian
+1 FAMC @F11@
+0 @I36@ INDI
+1 NAME Lorene /Harrison/
+2 GIVN Lorene
+2 SURN Harrison
+2 _MARN Litcher
+1 SEX F
+1 BIRT
+2 DATE 1919
+1 DEAT Y
+2 DATE 2005
+2 PLAC Baraboo, Wisconsin
+1 NOTE Death year is estimated based on Benjamin's Memory as a child. 
+
+1st Generation American from XXXX
+1 FAMS @F12@
+0 @I37@ INDI
+1 NAME Royce /Harrison/
+2 GIVN Royce
+2 SURN Harrison
+1 SEX M
+1 DEAT Y
+1 FAMS @F12@
+0 @I38@ INDI
+1 NAME Leroy /Fairman/
+2 GIVN Leroy
+2 SURN Fairman
+1 SEX M
+1 BIRT
+2 DATE 1916
+1 DEAT Y
+2 DATE 1970
+1 NATI American
+1 NOTE Birth and death year are estimates at the moment. 
+He died at age 52 between the years of 1968 and 1973.  
+1 FAMS @F13@
+0 @I39@ INDI
+1 NAME Gertrude /Fairman/
+2 GIVN Gertrude
+2 SURN Fairman
+2 NICK Trudy
+1 SEX F
+1 DEAT Y
+1 FAMS @F14@
+0 @F1@ FAM
+1 HUSB @I3@
+1 WIFE @I2@
+1 CHIL @I4@
+1 CHIL @I5@
+1 MARR
+2 DATE 2020
+2 PLAC Flagstaff Az
+0 @F2@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 MARR
+2 DATE 2024
+2 PLAC Prescott Az
+0 @F3@ FAM
+1 HUSB @I1@
+1 WIFE @I10@
+1 CHIL @I2@
+1 CHIL @I6@
+1 CHIL @I8@
+1 CHIL @I9@
+0 @F4@ FAM
+1 HUSB @I11@
+1 WIFE @I9@
+1 CHIL @I12@
+0 @F5@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 CHIL @I10@
+1 CHIL @I24@
+1 CHIL @I27@
+1 CHIL @I28@
+0 @F6@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I1@
+1 CHIL @I23@
+1 DIV Y
+0 @F7@ FAM
+1 HUSB @I18@
+1 WIFE @I17@
+1 CHIL @I15@
+1 CHIL @I26@
+0 @F8@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I16@
+1 CHIL @I25@
+0 @F9@ FAM
+1 HUSB @I22@
+1 WIFE @I21@
+1 CHIL @I20@
+0 @F10@ FAM
+1 HUSB @I29@
+1 WIFE @I23@
+1 CHIL @I30@
+1 CHIL @I31@
+1 CHIL @I32@
+0 @F11@ FAM
+1 HUSB @I28@
+1 WIFE @I33@
+1 CHIL @I34@
+1 CHIL @I35@
+0 @F12@ FAM
+1 HUSB @I37@
+1 WIFE @I36@
+1 CHIL @I14@
+0 @F13@ FAM
+1 HUSB @I38@
+1 CHIL @I13@
+0 @F14@ FAM
+1 WIFE @I39@
+1 CHIL @I13@
+0 TRLR

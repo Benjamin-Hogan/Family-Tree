@@ -1,0 +1,35 @@
+# Dependencies — regenerate with: npm install
+node_modules/
+
+# Compiled output — regenerate with: npm run build
+out/
+dist/
+
+# Packaged installers
+dist-electron/
+release/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+.claude/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp files
+*.tmp
+*.temp
+*.tsbuildinfo
+import-result.txt
+
+# Environment / secrets
+.env
+.env.local
+*.local
