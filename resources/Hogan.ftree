@@ -3,7 +3,7 @@
   "meta": {
     "title": "Hogan",
     "createdAt": "2026-06-03T23:27:44.070Z",
-    "updatedAt": "2026-07-10T22:56:49.671Z",
+    "updatedAt": "2026-07-11T00:30:17.547Z",
     "rootPersonId": "p_UT20lX85"
   },
   "persons": {
@@ -294,7 +294,12 @@
       "nationality": "Swedish",
       "id": "p_BL7LT5H9",
       "generation": -3,
-      "notes": "Immigrated from Gothenburg Sweden at the age of 3."
+      "notes": "Immigrated from Gothenburg Sweden at the age of 3.",
+      "birthDate": {
+        "year": 1919,
+        "month": 5,
+        "day": 28
+      }
     },
     "p_ZtjnzV2h": {
       "firstName": "Edward",
@@ -304,7 +309,12 @@
       "vitalStatus": "deceased",
       "birthPlace": "Brooklyn, New York",
       "id": "p_ZtjnzV2h",
-      "generation": -3
+      "generation": -3,
+      "birthDate": {
+        "year": 1918,
+        "month": 6,
+        "day": 6
+      }
     },
     "p_Etz320r3": {
       "firstName": "Everett",
@@ -885,7 +895,7 @@
       "middleName": "Earl",
       "lastName": "Litscher",
       "gender": "male",
-      "vitalStatus": "unknown",
+      "vitalStatus": "deceased",
       "birthDate": {
         "year": 1922,
         "month": 1,
@@ -931,7 +941,7 @@
       "middleName": "Henry",
       "lastName": "Litscher",
       "gender": "male",
-      "vitalStatus": "unknown",
+      "vitalStatus": "deceased",
       "birthDate": {
         "year": 1928,
         "month": 3,
@@ -1248,19 +1258,47 @@
       "lastName": "Wright",
       "gender": "male",
       "vitalStatus": "deceased",
-      "birthPlace": "Scott County, Kentucky",
-      "notes": "Generation I. Lived on Indian Creek in Coppage and Porter area of Scott County, Kentucky.",
-      "generation": -6
+      "birthPlace": "Fayette County, Kentucky",
+      "notes": "Lived on Indian Creek in Coppage and Porter area of Scott County, Kentucky.\n\nDocumentation: https://www.findagrave.com/memorial/116122967/milton_thomas-wright",
+      "generation": -6,
+      "birthDate": {
+        "year": 1819,
+        "month": 9,
+        "day": 15
+      },
+      "deathDate": {
+        "year": 1905
+      },
+      "deathPlace": "Wright Cemetery Porter, Scott County, Kentucky",
+      "attachments": [
+        {
+          "id": "a5566c3b-6b41-474c-bffe-628849c5de21",
+          "filename": "a5566c3b-6b41-474c-bffe-628849c5de21.png",
+          "originalName": "pasted-1783729817542.png",
+          "mimeType": "image/png",
+          "size": 343995,
+          "addedAt": "2026-07-11T00:30:17.546Z"
+        }
+      ],
+      "profilePhotoId": "a5566c3b-6b41-474c-bffe-628849c5de21"
     },
     "p_f76a83b07d81": {
       "id": "p_f76a83b07d81",
       "firstName": "Margaret",
       "middleName": "Jane",
-      "lastName": "Vance",
+      "lastName": "Wright",
       "gender": "female",
       "vitalStatus": "deceased",
       "birthPlace": "Scott County, Kentucky",
-      "generation": -6
+      "generation": -6,
+      "maidenName": "Vance",
+      "birthDate": {
+        "year": 1822
+      },
+      "deathDate": {
+        "year": 1912
+      },
+      "deathPlace": "Wright Cemetery Porter, Scott County, Kentucky, USA"
     },
     "p_013080ffc8f3": {
       "id": "p_013080ffc8f3",
@@ -1269,8 +1307,21 @@
       "lastName": "Wright",
       "gender": "male",
       "vitalStatus": "deceased",
-      "notes": "Known as \"Jim\". m/1 Sue Wright, m/2 Sarah Elizabeth Curtis.",
-      "generation": -5
+      "notes": "First marriage was with Sue Wright.\nSecond marriage was with Sarah Elizabeth Curtis.\n--------------------------\nSecond son of Milton Thomas and Margaret Jane Vance Wright. He lived in the Big Eagle Precinct of Scott County. In September of 1862, while General John Hunt Morgan's Calvary was in Georgetown, it is said that along with cousins James Vance, John Vance, and Milton Wright he ran away and joined the Confederacy, taking the family horse.\nHe was in the 3rd Kentucky Calvary, Henry Wolfe's Company, Gano's Regiment, and General Morgan's Brigade and detailed to Byrne's Horse Artillery in October of 1862. He fought in the Battle of Stones River, December 1862, the Great Ohio Raid, July, 1863, and Salineville, OH, July 26, 1863. He was captured by Union troops on July 26, 1863.\nAS a prisoner he first went to Camp Chase, Columbus, OH then Camp Douglas, Chicago, IL. In 1865 he was exchanged and sent to Point Lookout, MD then admitted to Chimborazo Hospital, Richmond, VA then to a smallpox hospital. While on furlough at home, the war ended.\nHis first wife was Susan, daughter of James Wright, with which he had 5 children. His second wife, Sarah Elizabeth Curtis, he married when she was just 15 and had 7 children.\nWhen he applied for his military pension, he was both deaf and blind as a result of smallpox contracted while in prison.",
+      "generation": -5,
+      "birthDate": {
+        "year": 1844,
+        "month": 7,
+        "day": 6
+      },
+      "deathDate": {
+        "year": 1920,
+        "month": 7,
+        "day": 6
+      },
+      "deathPlace": "Wright Cemetery, Porter, Scott County, Kentucky, USA",
+      "occupation": "3rd Kentucky Calvary",
+      "nationality": "American"
     },
     "p_ea9c6f748f6e": {
       "id": "p_ea9c6f748f6e",
@@ -1289,7 +1340,22 @@
       "lastName": "Wright",
       "gender": "male",
       "vitalStatus": "deceased",
-      "generation": -5
+      "generation": -5,
+      "birthDate": {
+        "year": 1855,
+        "month": 10,
+        "day": 1
+      },
+      "birthPlace": "Scott County, Kentucky, USA",
+      "deathDate": {
+        "year": 1930,
+        "month": 4,
+        "day": 20
+      },
+      "deathPlace": "Minorsville, Scott County, Kentucky, USA",
+      "occupation": "Farmer",
+      "nationality": "American",
+      "notes": "Kentucky Death Certificate\n#10539\nLorenzo Dow Wright\nMale, White, Married\nBorn: 1855, in Scott County, Kentucky\nAge: 75\nOccupation: Farmer\nFather: Milton Wright, born Fayette County, Kentucky\nMother: (Margaret Jane Vance about 1823 - about 1912 both Milton and Margaret Jane Vance Wright are buried in the Wright cemetery on Coppage Road, Stamping Ground, KY. They do not have headstones. Lonnie Wright history file)\nInformant: Milton Wright, Stamping Ground, Kentucky\nDied: April 20. 1930, Minorsville, Scott County, Kentucky\nCause of death: Apolexy\nAttending physician: L. F. Heath, Georgetown, Kentucky\nBurial: April 21, 1930, near Elmville, Ky\nUndertaker: Adams & Cassidy, Stamping Ground\n---------------------------\nKeith Family Cemetery\nElmville, Franklin County, Kentucky, USA\n"
     },
     "p_1fb3a00794f6": {
       "id": "p_1fb3a00794f6",
@@ -1303,20 +1369,47 @@
     "p_9a5082372623": {
       "id": "p_9a5082372623",
       "firstName": "Arbella",
-      "lastName": "Wright",
+      "lastName": "Devers",
       "gender": "female",
       "vitalStatus": "deceased",
       "notes": "Known as \"Bell\". m/1 ? Blair, m/2 Jim Devers.",
-      "generation": -5
+      "generation": -5,
+      "maidenName": "Wright",
+      "nickname": "Belle",
+      "birthDate": {
+        "year": 1845,
+        "month": 11,
+        "day": 25
+      },
+      "birthPlace": "Scott County, Kentucky, USA",
+      "deathDate": {
+        "year": 1932,
+        "month": 3,
+        "day": 27
+      },
+      "deathPlace": "Woodford County, Kentucky, USA"
     },
     "p_fc6e27318a6f": {
       "id": "p_fc6e27318a6f",
       "firstName": "Katherine",
-      "lastName": "Wright",
+      "lastName": "Devers",
       "gender": "female",
       "vitalStatus": "deceased",
       "notes": "Known as \"Kate\".",
-      "generation": -5
+      "generation": -5,
+      "maidenName": "Wright",
+      "nickname": "Kate",
+      "birthDate": {
+        "year": 1848,
+        "month": 8,
+        "day": 14
+      },
+      "birthPlace": "Scott County, Kentucky, USA",
+      "deathDate": {
+        "year": 1913,
+        "month": 10,
+        "day": 27
+      }
     },
     "p_a24f270022b4": {
       "id": "p_a24f270022b4",
@@ -1344,7 +1437,7 @@
         "day": 5
       },
       "birthPlace": "Scott County, Kentucky",
-      "notes": "Generation II. Son of Milton Thomas & Margaret Jane Vance.",
+      "notes": "Generation II. Son of Milton Thomas & Margaret Jane Vance.\n\nDocumentation: https://www.findagrave.com/memorial/64210970/milton-thomas-wright#view-photo=64529511",
       "generation": -5
     },
     "p_86519f11da91": {
@@ -1364,7 +1457,9 @@
         "month": 12,
         "day": 31
       },
-      "generation": -5
+      "generation": -5,
+      "maidenName": "Robey",
+      "deathPlace": "Scott County, Kentucky, USA"
     },
     "p_d613991c63a5": {
       "id": "p_d613991c63a5",
@@ -1449,9 +1544,15 @@
       "deathDate": {
         "year": 1968,
         "month": 6,
-        "day": 6
+        "day": 2
       },
-      "generation": -4
+      "generation": -4,
+      "birthPlace": "Scott County, Kentucky, USA",
+      "deathPlace": "Anderson, Madison County, Indiana, USA",
+      "occupation": "Steel Worker",
+      "nationality": "American",
+      "religion": "Baptist",
+      "notes": "Resident of Chesterfield\nSon of Milton and Amelia Robey Wright\nformer employe of Delco Remy and American Steel and Wire Co.\nMember of First Baptist Church\n\nFuneral services at Baker Bros. Funeral Home with the Rev. Raymond Sinkbiner officiating. Interment in East Maplewood Cemetery\n------------------------\nDocumentation -> https://www.findagrave.com/memorial/113620129/james_a-wright"
     },
     "p_993004f82acc": {
       "id": "p_993004f82acc",
@@ -1470,7 +1571,9 @@
         "month": 8,
         "day": 27
       },
-      "generation": -4
+      "generation": -4,
+      "birthPlace": "Kentucky, USA",
+      "deathPlace": "Anderson, Madison County, Indiana, USA"
     },
     "p_2b199ced816d": {
       "id": "p_2b199ced816d",
@@ -1529,7 +1632,7 @@
       "firstName": "John",
       "lastName": "Coy",
       "gender": "male",
-      "vitalStatus": "unknown",
+      "vitalStatus": "deceased",
       "birthDate": {
         "year": 1920,
         "month": 9,
@@ -1543,7 +1646,7 @@
       "middleName": "Anne",
       "lastName": "Coy",
       "gender": "female",
-      "vitalStatus": "deceased",
+      "vitalStatus": "unknown",
       "birthDate": {
         "year": 1952,
         "month": 3
@@ -1559,7 +1662,7 @@
       "id": "p_dc0644ff9908",
       "firstName": "Lynn",
       "lastName": "Coy",
-      "gender": "unknown",
+      "gender": "female",
       "vitalStatus": "deceased",
       "birthDate": {
         "year": 1953,
@@ -1634,7 +1737,7 @@
       "lastName": "Wright",
       "maidenName": "Little",
       "gender": "female",
-      "vitalStatus": "unknown",
+      "vitalStatus": "deceased",
       "birthDate": {
         "year": 1927,
         "month": 6,
@@ -1775,7 +1878,7 @@
       "middleName": "Maxine",
       "lastName": "Brown",
       "gender": "female",
-      "vitalStatus": "unknown",
+      "vitalStatus": "deceased",
       "birthDate": {
         "year": 1927,
         "month": 9,
@@ -1979,6 +2082,194 @@
       },
       "notes": "Steven Daniel Wright Jr.",
       "generation": -1
+    },
+    "p_tIdBoI09": {
+      "firstName": "Kenneth",
+      "lastName": "Hogan",
+      "nickname": "Kenny",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1947,
+        "month": 7,
+        "day": 17
+      },
+      "deathDate": {
+        "year": 1991,
+        "month": 7,
+        "day": 2
+      },
+      "id": "p_tIdBoI09",
+      "generation": -2
+    },
+    "p_P9Xe2BbI": {
+      "firstName": "Dennis",
+      "lastName": "Hogan",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1951,
+        "month": 3,
+        "day": 19
+      },
+      "id": "p_P9Xe2BbI",
+      "generation": -2
+    },
+    "p_BGkCr8RR": {
+      "firstName": "Oscar",
+      "middleName": "Gunnar",
+      "lastName": "Westerlund",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1895
+      },
+      "deathDate": {
+        "year": 1968
+      },
+      "id": "p_BGkCr8RR",
+      "generation": -4
+    },
+    "p_UAEDLWO4": {
+      "firstName": "Esther",
+      "middleName": "Dorothea",
+      "lastName": "Westerlund",
+      "maidenName": "Erikson",
+      "gender": "female",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1888
+      },
+      "deathDate": {
+        "year": 1958
+      },
+      "id": "p_UAEDLWO4",
+      "generation": -4
+    },
+    "p_3cY_nPkQ": {
+      "firstName": "Alice",
+      "middleName": "Charlotta",
+      "lastName": "Westerlund",
+      "gender": "female",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1927,
+        "month": 1,
+        "day": 18
+      },
+      "id": "p_3cY_nPkQ",
+      "generation": -3
+    },
+    "p_jfRsSIir": {
+      "firstName": "Karl",
+      "middleName": "Otto",
+      "lastName": "Westerlund",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1863
+      },
+      "deathDate": {
+        "year": 1908
+      },
+      "id": "p_jfRsSIir",
+      "generation": -5
+    },
+    "p_UZ6atrS5": {
+      "firstName": "Maria",
+      "middleName": "Charlotta",
+      "lastName": "Westerlund",
+      "maidenName": "Nilson-Halman",
+      "gender": "female",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1863
+      },
+      "deathDate": {
+        "year": 1928
+      },
+      "id": "p_UZ6atrS5",
+      "generation": -5
+    },
+    "p_T9lPvSNY": {
+      "firstName": "Karl",
+      "middleName": "Einar",
+      "lastName": "Westerlund",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1893
+      },
+      "deathDate": {
+        "year": 1977
+      },
+      "id": "p_T9lPvSNY",
+      "generation": -4
+    },
+    "p_3gVDzSpn": {
+      "firstName": "Elsa",
+      "middleName": "Teresia",
+      "lastName": "Westerlund",
+      "gender": "female",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1897
+      },
+      "deathDate": {
+        "year": 1958
+      },
+      "id": "p_3gVDzSpn",
+      "generation": -4
+    },
+    "p_BMByb5uY": {
+      "firstName": "Ernst",
+      "middleName": "Otto",
+      "lastName": "Westerlund",
+      "suffix": "Jr",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1900
+      },
+      "deathDate": {
+        "year": 1900
+      },
+      "notes": "Baby passed away at birth or in infancy - 1900",
+      "id": "p_BMByb5uY",
+      "generation": -4
+    },
+    "p_EzdQ4PfF": {
+      "firstName": "Eva",
+      "middleName": "Otilia",
+      "lastName": "Westerlund",
+      "gender": "female",
+      "vitalStatus": "deceased",
+      "birthDate": {
+        "year": 1902
+      },
+      "deathDate": {
+        "year": 1902
+      },
+      "notes": "Baby passed away at birth or in infancy - 1902",
+      "id": "p_EzdQ4PfF",
+      "generation": -4
+    },
+    "p_AYy_osie": {
+      "firstName": "Frank",
+      "lastName": "Hogan",
+      "gender": "male",
+      "vitalStatus": "deceased",
+      "id": "p_AYy_osie",
+      "generation": -4
+    },
+    "p_2TCI8EVj": {
+      "firstName": "Helen",
+      "lastName": "Hogan",
+      "maidenName": "Cavanaugh",
+      "gender": "female",
+      "vitalStatus": "deceased",
+      "id": "p_2TCI8EVj",
+      "generation": -4
     }
   },
   "relationships": {
@@ -3682,6 +3973,158 @@
       "person1Id": "p_f0f00391e262",
       "person2Id": "p_b5409f201a5f",
       "parentChildType": "biological"
+    },
+    "r_VrmXYKjs": {
+      "type": "parentChild",
+      "person1Id": "p_BL7LT5H9",
+      "person2Id": "p_tIdBoI09",
+      "parentChildType": "biological",
+      "id": "r_VrmXYKjs"
+    },
+    "r_iRn2xd8j": {
+      "type": "parentChild",
+      "person1Id": "p_ZtjnzV2h",
+      "person2Id": "p_tIdBoI09",
+      "parentChildType": "biological",
+      "id": "r_iRn2xd8j"
+    },
+    "r_c9-3Jg-j": {
+      "type": "parentChild",
+      "person1Id": "p_BL7LT5H9",
+      "person2Id": "p_P9Xe2BbI",
+      "parentChildType": "biological",
+      "id": "r_c9-3Jg-j"
+    },
+    "r_YKhM7kz_": {
+      "type": "parentChild",
+      "person1Id": "p_ZtjnzV2h",
+      "person2Id": "p_P9Xe2BbI",
+      "parentChildType": "biological",
+      "id": "r_YKhM7kz_"
+    },
+    "r_22-4QkyR": {
+      "type": "parentChild",
+      "person1Id": "p_BGkCr8RR",
+      "person2Id": "p_BL7LT5H9",
+      "parentChildType": "biological",
+      "id": "r_22-4QkyR"
+    },
+    "r_gUMVS0rL": {
+      "type": "spouse",
+      "person1Id": "p_BGkCr8RR",
+      "person2Id": "p_UAEDLWO4",
+      "id": "r_gUMVS0rL"
+    },
+    "r_7MN7AkWr": {
+      "type": "parentChild",
+      "person1Id": "p_UAEDLWO4",
+      "person2Id": "p_BL7LT5H9",
+      "parentChildType": "biological",
+      "id": "r_7MN7AkWr"
+    },
+    "r_m8wjA1SR": {
+      "type": "parentChild",
+      "person1Id": "p_UAEDLWO4",
+      "person2Id": "p_3cY_nPkQ",
+      "parentChildType": "biological",
+      "id": "r_m8wjA1SR"
+    },
+    "r_C8Em_1OY": {
+      "type": "parentChild",
+      "person1Id": "p_BGkCr8RR",
+      "person2Id": "p_3cY_nPkQ",
+      "parentChildType": "biological",
+      "id": "r_C8Em_1OY"
+    },
+    "r_5Mppd4C4": {
+      "type": "parentChild",
+      "person1Id": "p_jfRsSIir",
+      "person2Id": "p_BGkCr8RR",
+      "parentChildType": "biological",
+      "id": "r_5Mppd4C4"
+    },
+    "r_C5JSkxZ_": {
+      "type": "parentChild",
+      "person1Id": "p_UZ6atrS5",
+      "person2Id": "p_BGkCr8RR",
+      "parentChildType": "biological",
+      "id": "r_C5JSkxZ_"
+    },
+    "r_Bo5ODQOI": {
+      "type": "spouse",
+      "person1Id": "p_jfRsSIir",
+      "person2Id": "p_UZ6atrS5",
+      "id": "r_Bo5ODQOI"
+    },
+    "r_KCwfHQH3": {
+      "type": "parentChild",
+      "person1Id": "p_UZ6atrS5",
+      "person2Id": "p_T9lPvSNY",
+      "parentChildType": "biological",
+      "id": "r_KCwfHQH3"
+    },
+    "r_vI3a6ODU": {
+      "type": "parentChild",
+      "person1Id": "p_jfRsSIir",
+      "person2Id": "p_T9lPvSNY",
+      "parentChildType": "biological",
+      "id": "r_vI3a6ODU"
+    },
+    "r_tDe530hP": {
+      "type": "parentChild",
+      "person1Id": "p_UZ6atrS5",
+      "person2Id": "p_3gVDzSpn",
+      "parentChildType": "biological",
+      "id": "r_tDe530hP"
+    },
+    "r_BZmyy-FK": {
+      "type": "parentChild",
+      "person1Id": "p_jfRsSIir",
+      "person2Id": "p_3gVDzSpn",
+      "parentChildType": "biological",
+      "id": "r_BZmyy-FK"
+    },
+    "r_E34zDKXd": {
+      "type": "parentChild",
+      "person1Id": "p_UZ6atrS5",
+      "person2Id": "p_BMByb5uY",
+      "parentChildType": "biological",
+      "id": "r_E34zDKXd"
+    },
+    "r_eQqEDqQ4": {
+      "type": "parentChild",
+      "person1Id": "p_jfRsSIir",
+      "person2Id": "p_BMByb5uY",
+      "parentChildType": "biological",
+      "id": "r_eQqEDqQ4"
+    },
+    "r_QyJLoarH": {
+      "type": "parentChild",
+      "person1Id": "p_jfRsSIir",
+      "person2Id": "p_EzdQ4PfF",
+      "parentChildType": "biological",
+      "id": "r_QyJLoarH"
+    },
+    "r_rH267xDi": {
+      "type": "parentChild",
+      "person1Id": "p_UZ6atrS5",
+      "person2Id": "p_EzdQ4PfF",
+      "parentChildType": "biological",
+      "id": "r_rH267xDi"
+    },
+    "r_sT7WsIWS": {
+      "type": "parentChild",
+      "person1Id": "p_AYy_osie",
+      "person2Id": "p_ZtjnzV2h",
+      "parentChildType": "biological",
+      "id": "r_sT7WsIWS"
+    },
+    "r_fv9W8EIB": {
+      "type": "parentChild",
+      "person1Id": "p_2TCI8EVj",
+      "person2Id": "p_ZtjnzV2h",
+      "parentChildType": "biological",
+      "id": "r_fv9W8EIB"
     }
   },
   "settings": {
