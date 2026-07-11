@@ -9,4 +9,7 @@ export const SEARCH_DEBOUNCE_MS = 300
 export const MAX_RECENT_FILES = 10
 export const PHOTO_DIR = 'photos'
 export const DEFAULT_NODE_WIDTH = 200
-export const DEFAULT_NODE_HEIGHT = 100
+// Must comfortably fit PersonNode's worst case (photo row + maiden name +
+// date range + occupation, all present) — PersonNode renders at exactly
+// this fixed size, so a mismatch here is what causes node overlap.
+export const DEFAULT_NODE_HEIGHT = 130

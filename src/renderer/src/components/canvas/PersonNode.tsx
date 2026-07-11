@@ -5,6 +5,7 @@ import { formatDateRange } from '../../lib/date-utils'
 import { getProfilePhotoUrl } from '../../lib/attachments'
 import { useFamilyTreeStore } from '../../store/family-tree-store'
 import { useUIStore } from '../../store/ui-store'
+import { DEFAULT_NODE_WIDTH, DEFAULT_NODE_HEIGHT } from '@shared/constants'
 
 const GENDER_COLORS: Record<string, string> = {
   male: 'bg-blue-500',
@@ -75,13 +76,20 @@ function PersonNodeComponent({ data, selected }: NodeProps<PersonNodeData>) {
         ${selected ? 'ring-2 ring-blue-500 ring-offset-2 shadow-blue-100' : ''}
         ${dimmed ? 'opacity-25' : ''}
       `}
-      style={{ borderColor: generationColor, minWidth: 180, maxWidth: 220 }}
+      style={{
+        borderColor: generationColor,
+        width: DEFAULT_NODE_WIDTH,
+        height: DEFAULT_NODE_HEIGHT
+      }}
       onDoubleClick={handleDoubleClick}
     >
       {/* Generation color bar */}
       <div className="absolute left-0 top-0 bottom-0 w-1.5 rounded-l-lg" style={{ backgroundColor: generationColor }} />
 
-      <div className="pl-4 pr-3 py-2.5">
+      {/* Content — clipped to the node's fixed box so text/photo can never
+          bleed into neighboring nodes (the layout engine assumes this exact
+          size for every node; anything that escapes it causes overlap). */}
+      <div className="pl-4 pr-3 py-2.5 h-full overflow-hidden">
         {/* Photo + Name */}
         <div className="flex items-center gap-2">
           {photoUrl ? (
@@ -107,18 +115,21 @@ function PersonNodeComponent({ data, selected }: NodeProps<PersonNodeData>) {
         {person.occupation && (
           <div className="mt-0.5 text-xs text-gray-400 truncate pl-0.5">{person.occupation}</div>
         )}
-        {person.vitalStatus === 'deceased' && (
-          <div className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-gray-300" title="Deceased" />
-        )}
-        {isRoot && (
-          <div
-            className="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-yellow-400 text-yellow-900 text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-sm leading-none"
-            title="Root of tree — layout is based on this person"
-          >
-            ROOT
-          </div>
-        )}
       </div>
+
+      {/* Badges — deliberately outside the clipped content area so they can
+          sit at/beyond the node's edge without being cut off */}
+      {person.vitalStatus === 'deceased' && (
+        <div className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-gray-300" title="Deceased" />
+      )}
+      {isRoot && (
+        <div
+          className="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-yellow-400 text-yellow-900 text-[10px] font-bold px-1.5 py-0.5 rounded-full shadow-sm leading-none"
+          title="Root of tree — layout is based on this person"
+        >
+          ROOT
+        </div>
+      )}
 
       {/* Hover quick-add buttons */}
       <QuickAddBtn label="+" title="Add Child" position="bottom" onClick={openAddWith('child')} />
