@@ -23,6 +23,7 @@ export const IPC = {
   APP_SET_SETTINGS: 'app:set-settings',
   // Attachments (photos and other documents attached to a person)
   ATTACHMENT_ADD: 'attachment:add',
+  ATTACHMENT_ADD_FROM_DATA: 'attachment:add-from-data', // paste
   ATTACHMENT_REMOVE: 'attachment:remove',
   ATTACHMENT_REMOVE_ALL: 'attachment:remove-all',
   ATTACHMENT_OPEN: 'attachment:open'
@@ -66,6 +67,13 @@ export interface SaveFilePayload {
 
 export interface AttachmentAddPayload {
   personId: string
+}
+
+export interface AttachmentAddFromDataPayload {
+  personId: string
+  dataUrl: string
+  originalName: string
+  mimeType: string
 }
 
 export interface AttachmentRemovePayload {

@@ -32,6 +32,14 @@ function mimeTypeForExt(ext: string): string {
   return MIME_TYPES[ext.toLowerCase()] ?? 'application/octet-stream'
 }
 
+const EXT_FOR_MIME: Record<string, string> = Object.fromEntries(
+  Object.entries(MIME_TYPES).map(([ext, mime]) => [mime, ext])
+)
+
+function extForMimeType(mimeType: string): string {
+  return EXT_FOR_MIME[mimeType] ?? ''
+}
+
 function attachmentsDir(personId: string): string {
   return join(app.getPath('userData'), 'attachments', personId)
 }
@@ -129,6 +137,37 @@ export async function addAttachments(personId: string): Promise<Attachment[]> {
   }
 
   return added
+}
+
+/** Adds an attachment from raw clipboard data (paste), rather than a picked file on disk. */
+export async function addAttachmentFromData(
+  personId: string,
+  dataUrl: string,
+  originalName: string,
+  mimeType: string
+): Promise<Attachment> {
+  const dir = attachmentsDir(personId)
+  if (!existsSync(dir)) {
+    await mkdir(dir, { recursive: true })
+  }
+
+  const id = randomUUID()
+  const ext = extname(originalName) || extForMimeType(mimeType)
+  const filename = `${id}${ext}`
+  const destPath = join(dir, filename)
+
+  const base64 = dataUrl.replace(/^data:[^,]*,/, '')
+  await writeFile(destPath, Buffer.from(base64, 'base64'))
+  const stats = await stat(destPath)
+
+  return {
+    id,
+    filename,
+    originalName,
+    mimeType,
+    size: stats.size,
+    addedAt: new Date().toISOString()
+  }
 }
 
 export async function removeAttachment(personId: string, filename: string): Promise<void> {

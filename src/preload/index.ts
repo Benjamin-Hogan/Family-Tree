@@ -7,6 +7,7 @@ import type {
   ExportGedcomPayload,
   ExportCsvPayload,
   AttachmentAddPayload,
+  AttachmentAddFromDataPayload,
   AttachmentRemovePayload,
   AttachmentOpenPayload,
   AppSettings
@@ -45,6 +46,10 @@ const api = {
   // Attachments
   addAttachments: (personId: string): Promise<Attachment[]> =>
     ipcRenderer.invoke(IPC.ATTACHMENT_ADD, { personId } satisfies AttachmentAddPayload),
+  addAttachmentFromData: (personId: string, dataUrl: string, originalName: string, mimeType: string): Promise<Attachment> =>
+    ipcRenderer.invoke(IPC.ATTACHMENT_ADD_FROM_DATA, {
+      personId, dataUrl, originalName, mimeType
+    } satisfies AttachmentAddFromDataPayload),
   removeAttachment: (personId: string, filename: string) =>
     ipcRenderer.invoke(IPC.ATTACHMENT_REMOVE, { personId, filename } satisfies AttachmentRemovePayload),
   removeAllAttachments: (personId: string) => ipcRenderer.invoke(IPC.ATTACHMENT_REMOVE_ALL, personId),

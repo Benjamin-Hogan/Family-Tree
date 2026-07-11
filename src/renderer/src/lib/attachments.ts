@@ -42,3 +42,33 @@ export function attachmentIcon(mimeType: string): string {
   if (mimeType.startsWith('text/')) return '📃'
   return '📎'
 }
+
+export function readFileAsDataUrl(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result as string)
+    reader.onerror = () => reject(reader.error)
+    reader.readAsDataURL(file)
+  })
+}
+
+/** Pulls every pasted file (image or otherwise) out of a paste event's clipboard data. */
+export function filesFromClipboard(clipboardData: DataTransfer | null): File[] {
+  if (!clipboardData) return []
+  const files: File[] = []
+  for (const item of clipboardData.items) {
+    if (item.kind === 'file') {
+      const file = item.getAsFile()
+      if (file) files.push(file)
+    }
+  }
+  return files
+}
+
+/** Pasted images/files often lack a real filename ("image.png" for every browser copy) — give each a unique one. */
+export function nameForPastedFile(file: File, index: number): string {
+  if (file.name && file.name !== 'image.png') return file.name
+  const ext = file.type.split('/')[1]?.split('+')[0] || 'bin'
+  const suffix = index > 0 ? `-${index + 1}` : ''
+  return `pasted-${Date.now()}${suffix}.${ext}`
+}

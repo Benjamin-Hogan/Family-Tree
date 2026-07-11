@@ -1,36 +1,76 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useFamilyTreeStore } from '../../store/family-tree-store'
 import {
   isImageAttachment,
   attachmentUrl,
   formatFileSize,
   attachmentIcon,
-  getProfilePhotoAttachment
+  getProfilePhotoAttachment,
+  readFileAsDataUrl,
+  filesFromClipboard,
+  nameForPastedFile
 } from '../../lib/attachments'
 import type { Attachment, Person } from '@shared/types/person'
 
 export function AttachmentsSection({ person }: { person: Person }) {
   const { updatePerson } = useFamilyTreeStore()
   const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
   const attachments = person.attachments ?? []
+
+  const applyNewAttachments = (added: Attachment[]) => {
+    if (added.length === 0) return
+    const next = [...attachments, ...added]
+    const patch: Partial<Person> = { attachments: next }
+    // First photo ever added becomes the profile photo automatically
+    if (!person.profilePhotoId) {
+      const firstPhoto = added.find(isImageAttachment)
+      if (firstPhoto) patch.profilePhotoId = firstPhoto.id
+    }
+    updatePerson(person.id, patch)
+  }
 
   const handleAdd = async () => {
     setBusy(true)
+    setError(null)
     try {
-      const added = await window.api.addAttachments(person.id)
-      if (added.length === 0) return
-      const next = [...attachments, ...added]
-      const patch: Partial<Person> = { attachments: next }
-      // First photo ever added becomes the profile photo automatically
-      if (!person.profilePhotoId) {
-        const firstPhoto = added.find(isImageAttachment)
-        if (firstPhoto) patch.profilePhotoId = firstPhoto.id
-      }
-      updatePerson(person.id, patch)
+      applyNewAttachments(await window.api.addAttachments(person.id))
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not add attachment')
     } finally {
       setBusy(false)
     }
   }
+
+  // Paste (Ctrl+V) a copied image or file straight onto this person — e.g.
+  // right-click "Copy Image" on a photo in a browser, then paste here.
+  useEffect(() => {
+    const handlePaste = (e: ClipboardEvent) => {
+      const files = filesFromClipboard(e.clipboardData)
+      if (files.length === 0) return // no file data — leave normal text paste alone
+      e.preventDefault()
+
+      setBusy(true)
+      setError(null)
+      Promise.all(
+        files.map(async (file, i) => {
+          const dataUrl = await readFileAsDataUrl(file)
+          return window.api.addAttachmentFromData(
+            person.id,
+            dataUrl,
+            nameForPastedFile(file, i),
+            file.type || 'application/octet-stream'
+          )
+        })
+      )
+        .then(applyNewAttachments)
+        .catch((err) => setError(err instanceof Error ? err.message : 'Could not paste attachment'))
+        .finally(() => setBusy(false))
+    }
+
+    window.addEventListener('paste', handlePaste)
+    return () => window.removeEventListener('paste', handlePaste)
+  }, [person, updatePerson])
 
   const handleRemove = async (a: Attachment) => {
     if (!confirm(`Remove "${a.originalName}"?`)) return
@@ -59,13 +99,16 @@ export function AttachmentsSection({ person }: { person: Person }) {
           className="text-xs text-blue-600 hover:text-blue-700 font-medium disabled:opacity-50"
           onClick={handleAdd}
           disabled={busy}
+          title="Or copy an image/file elsewhere and paste it (Ctrl+V) here"
         >
-          {busy ? 'Adding…' : '+ Add'}
+          {busy ? 'Working…' : '+ Add'}
         </button>
       </div>
 
+      {error && <p className="text-xs text-red-500 mb-2">{error}</p>}
+
       {attachments.length === 0 ? (
-        <p className="text-xs text-gray-400">No photos or documents attached.</p>
+        <p className="text-xs text-gray-400">No photos or documents attached. Click + Add, or copy an image and paste it (Ctrl+V) here.</p>
       ) : (
         <div className="grid grid-cols-3 gap-2">
           {attachments.map((a) => {

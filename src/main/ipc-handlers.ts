@@ -5,6 +5,7 @@ import {
   saveFile,
   saveFileAs,
   addAttachments,
+  addAttachmentFromData,
   removeAttachment,
   removeAllAttachments,
   openAttachment,
@@ -26,6 +27,7 @@ import type {
   ExportCsvPayload,
   SaveFilePayload,
   AttachmentAddPayload,
+  AttachmentAddFromDataPayload,
   AttachmentRemovePayload,
   AttachmentOpenPayload,
   AppSettings
@@ -83,6 +85,10 @@ export function registerIpcHandlers(): void {
   // ── Attachments ────────────────────────────────────────────────────────────
   handle(IPC.ATTACHMENT_ADD, async (_, payload: AttachmentAddPayload) =>
     addAttachments(payload.personId)
+  )
+
+  handle(IPC.ATTACHMENT_ADD_FROM_DATA, async (_, payload: AttachmentAddFromDataPayload) =>
+    addAttachmentFromData(payload.personId, payload.dataUrl, payload.originalName, payload.mimeType)
   )
 
   handle(IPC.ATTACHMENT_REMOVE, async (_, payload: AttachmentRemovePayload) =>
